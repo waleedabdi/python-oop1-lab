@@ -2,6 +2,8 @@
 
 
 class Coffee:
+    """Represent a coffee with a supported size and tip-adjustable price."""
+
     VALID_SIZES = ("Small", "Medium", "Large")
 
     def __init__(self, size, price):
@@ -14,6 +16,7 @@ class Coffee:
 
     @size.setter
     def size(self, value):
+        # Reject unsupported sizes rather than changing the stored value.
         if value in self.VALID_SIZES:
             self._size = value
         else:

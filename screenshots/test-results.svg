@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+  <rect width="960" height="300" fill="#1e1e1e"/>
+  <rect x="24" y="24" width="912" height="252" rx="8" fill="#252526" stroke="#3c3c3c"/>
+  <circle cx="50" cy="52" r="7" fill="#ff5f56"/>
+  <circle cx="72" cy="52" r="7" fill="#ffbd2e"/>
+  <circle cx="94" cy="52" r="7" fill="#27c93f"/>
+  <text x="48" y="104" fill="#d4d4d4" font-family="monospace" font-size="20">$ pytest -q</text>
+  <text x="48" y="154" fill="#d4d4d4" font-family="monospace" font-size="20">.......                                               [100%]</text>
+  <text x="48" y="204" fill="#4ec9b0" font-family="monospace" font-size="24">7 passed in 0.09s</text>
+  <text x="48" y="250" fill="#9cdcfe" font-family="monospace" font-size="16">Book and Coffee model test suite</text>
+</svg>
